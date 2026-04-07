@@ -1,0 +1,10 @@
+Copyright (c) 2026 Stanza. All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to install and use the Software as a Visual Studio Code extension via the official Visual Studio Code Marketplace or Open VSX Registry.
+
+The following restrictions apply:
+1. You may NOT modify, adapt, reverse engineer, decompile, or disassemble the Software.
+2. You may NOT redistribute, sublicense, or sell copies of the Software, its source code, or any derivative works.
+3. You may NOT host or provide the Software for download from any other source without express written permission.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

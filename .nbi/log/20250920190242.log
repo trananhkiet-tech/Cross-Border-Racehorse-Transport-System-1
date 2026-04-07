@@ -1,0 +1,523 @@
+[2025-09-20 19:02:42.469]: entering -- org.netbeans.installer.Installer.main():61
+[2025-09-20 19:02:42.470]: initializing the installer engine
+[2025-09-20 19:02:42.470]:     entering -- org.netbeans.installer.Installer.<init>():96
+[2025-09-20 19:02:42.470]:     ... initializing ErrorHandler
+[2025-09-20 19:02:42.471]:     ... end of ErrorHandler initialization
+[2025-09-20 19:02:42.471]:     exiting -- org.netbeans.installer.Installer.<init>():96
+[2025-09-20 19:02:42.471]:     entering -- org.netbeans.installer.Installer.<init>():97
+[2025-09-20 19:02:42.471]:     dumping target system information
+[2025-09-20 19:02:42.471]:         system properties:
+[2025-09-20 19:02:42.472]:             file.encoding => UTF-8
+[2025-09-20 19:02:42.472]:             file.separator => \
+[2025-09-20 19:02:42.472]:             java.class.path => C:\Users\USER\AppData\Local\Temp\\NBI05664.tmp\bundle.jar
+[2025-09-20 19:02:42.472]:             java.class.version => 69.0
+[2025-09-20 19:02:42.472]:             java.home => C:\Program Files\Java\jdk-25
+[2025-09-20 19:02:42.472]:             java.io.tmpdir => C:\Users\USER\AppData\Local\Temp\
+[2025-09-20 19:02:42.472]:             java.library.path => C:\Program Files\Java\jdk-25\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\Program Files\dotnet\;C:\Program Files (x86)\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Users\USER\AppData\Local\Microsoft\WindowsApps;C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin;.
+[2025-09-20 19:02:42.472]:             java.runtime.name => Java(TM) SE Runtime Environment
+[2025-09-20 19:02:42.472]:             java.runtime.version => 25+37-LTS-3491
+[2025-09-20 19:02:42.472]:             java.specification.name => Java Platform API Specification
+[2025-09-20 19:02:42.472]:             java.specification.vendor => Oracle Corporation
+[2025-09-20 19:02:42.472]:             java.specification.version => 25
+[2025-09-20 19:02:42.472]:             java.vendor => Oracle Corporation
+[2025-09-20 19:02:42.472]:             java.vendor.url => https://java.oracle.com/
+[2025-09-20 19:02:42.472]:             java.vendor.url.bug => https://bugreport.java.com/bugreport/
+[2025-09-20 19:02:42.472]:             java.version => 25
+[2025-09-20 19:02:42.473]:             java.version.date => 2025-09-16
+[2025-09-20 19:02:42.473]:             java.vm.compressedOopsMode => Zero based
+[2025-09-20 19:02:42.473]:             java.vm.info => mixed mode, sharing
+[2025-09-20 19:02:42.473]:             java.vm.name => Java HotSpot(TM) 64-Bit Server VM
+[2025-09-20 19:02:42.473]:             java.vm.specification.name => Java Virtual Machine Specification
+[2025-09-20 19:02:42.473]:             java.vm.specification.vendor => Oracle Corporation
+[2025-09-20 19:02:42.473]:             java.vm.specification.version => 25
+[2025-09-20 19:02:42.473]:             java.vm.vendor => Oracle Corporation
+[2025-09-20 19:02:42.473]:             java.vm.version => 25+37-LTS-3491
+[2025-09-20 19:02:42.473]:             jdk.debug => release
+[2025-09-20 19:02:42.473]:             line.separator => 
+[2025-09-20 19:02:42.473]:             native.encoding => Cp1252
+[2025-09-20 19:02:42.473]:             netbeans.default_cachedir_root => C:\Users\USER\AppData\Local\NetBeans\Cache
+[2025-09-20 19:02:42.473]:             netbeans.default_userdir_root => C:\Users\USER\AppData\Roaming\NetBeans
+[2025-09-20 19:02:42.473]:             os.arch => amd64
+[2025-09-20 19:02:42.473]:             os.name => Windows 11
+[2025-09-20 19:02:42.473]:             os.version => 10.0
+[2025-09-20 19:02:42.473]:             path.separator => ;
+[2025-09-20 19:02:42.473]:             stderr.encoding => Cp1252
+[2025-09-20 19:02:42.473]:             stdin.encoding => Cp1252
+[2025-09-20 19:02:42.473]:             stdout.encoding => Cp1252
+[2025-09-20 19:02:42.473]:             sun.arch.data.model => 64
+[2025-09-20 19:02:42.473]:             sun.boot.library.path => C:\Program Files\Java\jdk-25\bin
+[2025-09-20 19:02:42.473]:             sun.cpu.endian => little
+[2025-09-20 19:02:42.473]:             sun.cpu.isalist => amd64
+[2025-09-20 19:02:42.473]:             sun.io.unicode.encoding => UnicodeLittle
+[2025-09-20 19:02:42.473]:             sun.java.command => org.netbeans.installer.Installer
+[2025-09-20 19:02:42.473]:             sun.java.launcher => SUN_STANDARD
+[2025-09-20 19:02:42.473]:             sun.jnu.encoding => Cp1252
+[2025-09-20 19:02:42.473]:             sun.management.compiler => HotSpot 64-Bit Tiered Compilers
+[2025-09-20 19:02:42.473]:             sun.os.patch.level => 
+[2025-09-20 19:02:42.474]:             user.country => US
+[2025-09-20 19:02:42.474]:             user.dir => C:\Users\USER\Downloads
+[2025-09-20 19:02:42.474]:             user.home => C:\Users\USER
+[2025-09-20 19:02:42.474]:             user.language => en
+[2025-09-20 19:02:42.474]:             user.name => USER
+[2025-09-20 19:02:42.474]:             user.script => 
+[2025-09-20 19:02:42.474]:             user.timezone => Asia/Saigon
+[2025-09-20 19:02:42.474]:             user.variant => 
+[2025-09-20 19:02:42.474]:     ... end of target system information
+[2025-09-20 19:02:42.474]:     exiting -- org.netbeans.installer.Installer.<init>():97
+[2025-09-20 19:02:42.493]:     loading jni library
+[2025-09-20 19:02:42.493]:         library resource path: native/jnilib/windows/windows-x64.dll
+[2025-09-20 19:02:42.583]:         library file path: C:\Users\USER\AppData\Local\Temp\nbi-3563880215843109437.tmp
+[2025-09-20 19:02:42.615]:         ... successfully loaded the library
+[2025-09-20 19:02:42.618]:     entering -- org.netbeans.installer.Installer.<init>():102
+[2025-09-20 19:02:42.618]:     parsing command-line arguments
+[2025-09-20 19:02:42.620]:         ... no command line arguments were specified
+[2025-09-20 19:02:42.620]:     ... finished parsing command line arguments
+[2025-09-20 19:02:42.620]:     exiting -- org.netbeans.installer.Installer.<init>():102
+[2025-09-20 19:02:42.620]:     entering -- org.netbeans.installer.Installer.<init>():103
+[2025-09-20 19:02:42.620]:     loading engine properties
+[2025-09-20 19:02:42.620]:         loading engine properties
+[2025-09-20 19:02:42.624]:             loading nbi.wizard.ui.swing.frame.width.default => 600
+[2025-09-20 19:02:42.624]:             loading nbi.wizard.ui.swing.frame.width.gtk => 704
+[2025-09-20 19:02:42.624]:             loading nbi.wizard.ui.swing.frame.head.right.image => resource:org/netbeans/installer/wizard/wizard-description-background.png
+[2025-09-20 19:02:42.624]:             loading nbi.wizard.ui.swing.frame.minimum.width.nimbus => 624
+[2025-09-20 19:02:42.624]:             loading nbi.wizard.ui.swing.frame.minimum.height.win.xp => 450
+[2025-09-20 19:02:42.624]:             loading nbi.wizard.ui.swing.frame.minimum.height.nimbus => 512
+[2025-09-20 19:02:42.624]:             loading nbi.wizard.ui.swing.frame.title.prefix => Apache NetBeans IDE Installer
+[2025-09-20 19:02:42.624]:             loading nbi.wizard.ui.swing.frame.width.nimbus => 624
+[2025-09-20 19:02:42.624]:             loading nbi.wizard.ui.swing.frame.width.win.xp => 600
+[2025-09-20 19:02:42.625]:             loading nbi.overall.license.jdk5.resource => org/netbeans/installer/product/components/netbeans-license-jdk5.txt
+[2025-09-20 19:02:42.625]:             loading nbi.wizard.ui.swing.frame.minimum.height.win.classic => 442
+[2025-09-20 19:02:42.625]:             loading nbi.overall.license.jtb.resource => org/netbeans/installer/product/components/netbeans-license-jtb.txt
+[2025-09-20 19:02:42.625]:             loading nbi.wizard.ui.swing.frame.height.motif => 470
+[2025-09-20 19:02:42.625]:             loading nbi.wizard.ui.swing.frame.minimum.width.default => 600
+[2025-09-20 19:02:42.625]:             loading nbi.wizard.ui.swing.frame.height.aqua => 480
+[2025-09-20 19:02:42.625]:             loading nbi.wizard.ui.swing.frame.minimum.width.win.xp => 600
+[2025-09-20 19:02:42.625]:             loading nbi.overall.license.jdk6.resource => org/netbeans/installer/product/components/netbeans-license-jdk6.txt
+[2025-09-20 19:02:42.625]:             loading nbi.wizard.ui.swing.frame.minimum.height.aqua => 480
+[2025-09-20 19:02:42.625]:             loading nbi.wizard.ui.swing.frame.minimum.height.default => 500
+[2025-09-20 19:02:42.625]:             loading nbi.overall.license.mysql.resource => org/netbeans/installer/product/components/netbeans-license-mysql.txt
+[2025-09-20 19:02:42.625]:             loading nbi.product.suggest.install => true
+[2025-09-20 19:02:42.625]:             loading nbi.wizard.ui.swing.frame.icon => resource:org/netbeans/installer/wizard/wizard-icon.png
+[2025-09-20 19:02:42.625]:             loading nbi.wizard.ui.swing.frame.width.aqua => 640
+[2025-09-20 19:02:42.625]:             loading nbi.wizard.ui.swing.frame.minimum.height.motif => 470
+[2025-09-20 19:02:42.626]:             loading nbi.wizard.ui.swing.frame.minimum.height.gtk => 528
+[2025-09-20 19:02:42.626]:             loading nbi.product.remove.corrupted.products.silently => true
+[2025-09-20 19:02:42.626]:             loading nbi.wizard.ui.swing.frame.width.motif => 624
+[2025-09-20 19:02:42.626]:             loading nbi.wizard.ui.swing.frame.minimum.width.win.classic => 588
+[2025-09-20 19:02:42.626]:             loading nbi.wizard.ui.swing.welcome.left.bottom.image => resource:org/netbeans/installer/wizard/components/panels/netbeans/resources/welcome-left-bottom.png
+[2025-09-20 19:02:42.626]:             loading nbi.macosx.application.directory.name => NetBeans IDE Installer
+[2025-09-20 19:02:42.626]:             loading nbi.overall.license.resource => org/netbeans/installer/product/components/netbeans-license.txt
+[2025-09-20 19:02:42.626]:             loading nbi.wizard.ui.swing.frame.height.gtk => 528
+[2025-09-20 19:02:42.626]:             loading nbi.wizard.ui.swing.frame.minimum.width.metal => 624
+[2025-09-20 19:02:42.626]:             loading nbi.wizard.ui.swing.frame.minimum.width.motif => 624
+[2025-09-20 19:02:42.626]:             loading nbi.wizard.ui.swing.frame.height.metal => 470
+[2025-09-20 19:02:42.626]:             loading nbi.wizard.ui.swing.frame.minimum.width.gtk => 704
+[2025-09-20 19:02:42.626]:             loading nbi.junit.license.resource => org/netbeans/installer/product/components/junit-license.txt
+[2025-09-20 19:02:42.626]:             loading nbi.wizard.ui.swing.frame.width.metal => 624
+[2025-09-20 19:02:42.626]:             loading nbi.wizard.ui.swing.frame.height.default => 500
+[2025-09-20 19:02:42.626]:             loading nbi.wizard.ui.swing.frame.height.win.classic => 442
+[2025-09-20 19:02:42.626]:             loading nbi.wizard.ui.swing.frame.height.win.xp => 450
+[2025-09-20 19:02:42.626]:             loading nbi.wizard.ui.swing.frame.height.nimbus => 512
+[2025-09-20 19:02:42.626]:             loading nbi.overall.license.javafx.resource => org/netbeans/installer/product/components/netbeans-license-javafx.txt
+[2025-09-20 19:02:42.626]:             loading nbi.wizard.ui.swing.frame.title.pattern => {0}
+[2025-09-20 19:02:42.626]:             loading nbi.wizard.ui.swing.frame.width.win.classic => 588
+[2025-09-20 19:02:42.626]:             loading nbi.wizard.ui.swing.frame.minimum.height.metal => 470
+[2025-09-20 19:02:42.626]:             loading nbi.wizard.ui.swing.frame.minimum.width.aqua => 640
+[2025-09-20 19:02:42.628]:     ... finished loading engine properties
+[2025-09-20 19:02:42.628]:     exiting -- org.netbeans.installer.Installer.<init>():103
+[2025-09-20 19:02:42.628]:     initializing the local directory
+[2025-09-20 19:02:42.628]:         ... custom local directory was not specified, using the default
+[2025-09-20 19:02:42.628]:         ... local directory: C:\Users\USER\.nbi
+[2025-09-20 19:02:42.628]:     ... finished initializing local directory
+[2025-09-20 19:02:42.664]:     entering -- org.netbeans.installer.Installer.<init>():109
+[2025-09-20 19:02:42.664]:     ... initializing DownloadManager
+[2025-09-20 19:02:42.668]:         file not exist, queue is empty!
+[2025-09-20 19:02:42.672]:     ... end of initializing DownloadManager
+[2025-09-20 19:02:42.673]:     exiting -- org.netbeans.installer.Installer.<init>():109
+[2025-09-20 19:02:42.673]:     entering -- org.netbeans.installer.Installer.<init>():110
+[2025-09-20 19:02:42.673]:     ... initializing Registry
+[2025-09-20 19:02:42.679]:     ... end of initializing ErrorHandler
+[2025-09-20 19:02:42.679]:     exiting -- org.netbeans.installer.Installer.<init>():110
+[2025-09-20 19:02:42.679]:     entering -- org.netbeans.installer.Installer.<init>():111
+[2025-09-20 19:02:42.679]:     ... initializing Wizard
+[2025-09-20 19:02:42.769]:         ... loading registry from resource:data/registry.xml
+[2025-09-20 19:02:42.803]:         entering -- org.netbeans.installer.product.Registry.loadProductRegistry():981
+[2025-09-20 19:02:42.804]:         validating previous installations
+[2025-09-20 19:02:42.804]:         ... validating installations finished
+[2025-09-20 19:02:42.804]:         exiting -- org.netbeans.installer.product.Registry.loadProductRegistry():981
+[2025-09-20 19:02:42.807]:         Can`t load message in bundle org.netbeans.installer.wizard.components.panels.netbeans.Bundle for key NPrISP.installation.folders using [jdk.internal.loader.ClassLoaders$AppClassLoader@105be200] classloader
+[2025-09-20 19:02:42.811]:     ... end of initializing Wizard
+[2025-09-20 19:02:42.812]:     exiting -- org.netbeans.installer.Installer.<init>():111
+[2025-09-20 19:02:42.812]:     creating lock file
+[2025-09-20 19:02:42.812]:         ... created lock file: C:\Users\USER\.nbi\.nbilock
+[2025-09-20 19:02:42.812]:     finished creating lock file
+[2025-09-20 19:02:42.812]: ... finished initializing the engine
+[2025-09-20 19:02:42.812]: exiting -- org.netbeans.installer.Installer.main():61
+[2025-09-20 19:02:42.812]: entering -- org.netbeans.installer.Installer.main():61
+[2025-09-20 19:02:42.812]: starting the installer
+[2025-09-20 19:02:42.815]:     ... initializing look and feel
+[2025-09-20 19:02:42.815]:         ... custom look and feel class name was not specified, using system default
+[2025-09-20 19:02:42.878]:         ... class name: com.sun.java.swing.plaf.windows.WindowsLookAndFeel
+[2025-09-20 19:02:42.878]:         ... get installed L&Fs
+[2025-09-20 19:02:42.915]:         ... set specified L&F
+[2025-09-20 19:02:42.937]:         ... check headless
+[2025-09-20 19:02:42.937]:         ... creating JFileChooser object to check possible issues with UI
+[2025-09-20 19:02:43.334]:         ... getting default Toolkit to check possible issues with UI
+[2025-09-20 19:02:43.334]:         ... creating JProgressBar object to check possible issues with UI
+[2025-09-20 19:02:43.336]:         ... all UI checks done
+[2025-09-20 19:02:43.336]:         ... L&F is set
+[2025-09-20 19:02:43.336]:     ... initializing L&F finished
+[2025-09-20 19:02:43.430]:     NameResolver - to parse &Help!
+[2025-09-20 19:02:43.432]:     NameResolver - to parse < &Back
+[2025-09-20 19:02:43.433]:     NameResolver - to parse &Next >
+[2025-09-20 19:02:43.433]:     NameResolver - to parse Cancel
+[2025-09-20 19:02:43.435]:     NameResolver - to parse Configuring the Installer...
+[2025-09-20 19:02:43.436]:     NameResolver - to parse Configuring the Installer...
+[2025-09-20 19:02:43.440]:     NameResolver - to parse Configuring the Installer...
+[2025-09-20 19:02:43.440]:     NameResolver - to parse Configuring the Installer...
+[2025-09-20 19:02:43.441]:     NameResolver - to parse Please wait while Apache NetBeans IDE installer initializes
+[2025-09-20 19:02:43.459]:     NameResolver - to parse Configuring the Installer...
+[2025-09-20 19:02:43.460]:     NameResolver - to parse Please wait while Apache NetBeans IDE installer initializes
+[2025-09-20 19:02:43.461]: ... finished starting the installer
+[2025-09-20 19:02:43.461]: exiting -- org.netbeans.installer.Installer.main():61
+[2025-09-20 19:02:43.461]: NameResolver - to parse Configuring the Installer...
+[2025-09-20 19:02:43.462]: entering -- org.netbeans.installer.wizard.components.actions.InitializeRegistryAction.execute():53
+[2025-09-20 19:02:43.462]: initializing product registry
+[2025-09-20 19:02:43.462]:     entering -- org.netbeans.installer.product.Registry.initializeRegistry():170
+[2025-09-20 19:02:43.462]:     initializing product registry properties
+[2025-09-20 19:02:43.462]:         initializing local product cache directory
+[2025-09-20 19:02:43.462]:         ... C:\Users\USER\.nbi\product-cache
+[2025-09-20 19:02:43.462]:         initializing local product registry file
+[2025-09-20 19:02:43.463]:         copying file: C:\Users\USER\.nbi\tmp\default-registry.xml to: C:\Users\USER\.nbi\registry.xml
+[2025-09-20 19:02:43.473]:             ... C:\Users\USER\.nbi\registry.xml
+[2025-09-20 19:02:43.473]:             initializing local product registry stub uri
+[2025-09-20 19:02:43.473]:             ... resource:org/netbeans/installer/product/default-registry.xml
+[2025-09-20 19:02:43.473]:             initializing bundled product registry uri
+[2025-09-20 19:02:43.474]:             ... resource:data/registry.xml
+[2025-09-20 19:02:43.474]:             initializing product registry schema uri
+[2025-09-20 19:02:43.474]:             ... resource:org/netbeans/installer/product/registry.xsd
+[2025-09-20 19:02:43.474]:             initializing remote product registries uris
+[2025-09-20 19:02:43.474]:             initializing state file schema uri
+[2025-09-20 19:02:43.474]:             ... resource:org/netbeans/installer/product/state-file.xsd
+[2025-09-20 19:02:43.474]:             initializing default state file uri
+[2025-09-20 19:02:43.474]:             ... resource:org/netbeans/installer/product/default-state-file.xml
+[2025-09-20 19:02:43.474]:             initializing target platform
+[2025-09-20 19:02:43.474]:             ... windows-x64
+[2025-09-20 19:02:43.474]:     initializing product registry properties
+[2025-09-20 19:02:43.474]:     exiting -- org.netbeans.installer.product.Registry.initializeRegistry():170
+[2025-09-20 19:02:43.475]:     ... loading registry from file:/C:/Users/USER/.nbi/registry.xml
+[2025-09-20 19:02:43.483]:     entering -- org.netbeans.installer.product.Registry.loadProductRegistry():981
+[2025-09-20 19:02:43.483]:     validating previous installations
+[2025-09-20 19:02:43.483]:     ... validating installations finished
+[2025-09-20 19:02:43.483]:     exiting -- org.netbeans.installer.product.Registry.loadProductRegistry():981
+[2025-09-20 19:02:43.483]:     ... loading registry from resource:data/registry.xml
+[2025-09-20 19:02:43.497]:     entering -- org.netbeans.installer.product.Registry.loadProductRegistry():981
+[2025-09-20 19:02:43.498]:     validating previous installations
+[2025-09-20 19:02:43.498]:     ... validating installations finished
+[2025-09-20 19:02:43.498]:     exiting -- org.netbeans.installer.product.Registry.loadProductRegistry():981
+[2025-09-20 19:02:43.498]: ... product registry initialization complete
+[2025-09-20 19:02:43.498]: exiting -- org.netbeans.installer.wizard.components.actions.InitializeRegistryAction.execute():53
+[2025-09-20 19:02:43.499]: NameResolver - to parse Extracting configuration logic for {0}
+[2025-09-20 19:02:43.702]: NameResolver - to parse Extracting configuration logic for {0}
+[2025-09-20 19:02:43.906]: NameResolver - to parse Extracting configuration logic for {0}
+[2025-09-20 19:02:44.108]: NameResolver - to parse Extracting configuration logic for {0}
+[2025-09-20 19:02:44.311]: NameResolver - to parse Extracting configuration logic for {0}
+[2025-09-20 19:02:44.516]: NameResolver - to parse Extracting configuration logic for {0}
+[2025-09-20 19:02:44.748]: entering -- org.netbeans.installer.wizard.components.actions.netbeans.NbInitializationAction.execute():116
+[2025-09-20 19:02:44.748]: search for all java locations
+[2025-09-20 19:02:44.948]:     checking for possible java locations in windows registry
+[2025-09-20 19:02:44.948]:         ... alternative registry view is also supported
+[2025-09-20 19:02:44.949]:     ... finished
+[2025-09-20 19:02:44.949]:     checking for possible java locations in environment
+[2025-09-20 19:02:44.949]:     ... finished
+[2025-09-20 19:02:44.953]:     NameResolver - to parse $S{java.home}
+[2025-09-20 19:02:44.956]:     NameResolver - to parse $S{java.home}/..
+[2025-09-20 19:02:44.958]:     NameResolver - to parse $N{install}
+[2025-09-20 19:02:44.959]:           --- parsed to C:\Program Files
+[2025-09-20 19:02:44.961]:     NameResolver - to parse $N{install}/Java
+[2025-09-20 19:02:44.961]:           --- parsed to C:\Program Files/Java
+[2025-09-20 19:02:44.962]:     investigating java home candidate: C:\Program Files\Java\jdk-25
+[2025-09-20 19:02:44.963]:         executing command: C:\Program Files\Java\jdk-25\bin\java.exe -classpath C:\Users\USER\.nbi\tmp TestJDK, in directory: .
+[2025-09-20 19:02:45.055]:             [stdout]: 25
+[2025-09-20 19:02:45.055]:             [stdout]: 25+37-LTS-3491
+[2025-09-20 19:02:45.056]:             [stdout]: Oracle Corporation
+[2025-09-20 19:02:45.056]:             [stdout]: Windows 11
+[2025-09-20 19:02:45.056]:             [stdout]: amd64
+[2025-09-20 19:02:45.056]:             [return]: 0
+[2025-09-20 19:02:45.056]:         ... command execution finished
+[2025-09-20 19:02:45.057]:         ... java.version    = 25
+[2025-09-20 19:02:45.057]:         ... java.vm.version = 25+37-LTS-3491
+[2025-09-20 19:02:45.057]:         ... java.vendor     = Oracle Corporation
+[2025-09-20 19:02:45.057]:         ... os.name         = Windows 11
+[2025-09-20 19:02:45.057]:         ... os.arch         = amd64
+[2025-09-20 19:02:45.057]:         ... version string : 25+37-LTS-3491
+[2025-09-20 19:02:45.058]:         ... put jdk info to the Java map
+[2025-09-20 19:02:45.058]:     ... parsed java: 3491.0.0.0.0 by Oracle Corporation; final=true
+[2025-09-20 19:02:45.064]:     investigating java home candidate: C:\Program Files\Java\jdk-25\bin
+[2025-09-20 19:02:45.075]:     investigating java home candidate: C:\Program Files\Java\jdk-25\conf
+[2025-09-20 19:02:45.082]:     investigating java home candidate: C:\Program Files\Java\jdk-25\include
+[2025-09-20 19:02:45.089]:     investigating java home candidate: C:\Program Files\Java\jdk-25\jmods
+[2025-09-20 19:02:45.098]:     investigating java home candidate: C:\Program Files\Java\jdk-25\legal
+[2025-09-20 19:02:45.106]:     investigating java home candidate: C:\Program Files\Java\jdk-25\lib
+[2025-09-20 19:02:45.112]:     investigating java home candidate: C:\Program Files\Java
+[2025-09-20 19:02:45.118]:     investigating java home candidate: C:\Program Files\Java\jdk-25
+[2025-09-20 19:02:45.118]:     ... parsed java: 3491.0.0.0.0 by Oracle Corporation; final=true
+[2025-09-20 19:02:45.125]:     investigating java home candidate: C:\Program Files
+[2025-09-20 19:02:45.133]:     investigating java home candidate: C:\Program Files\ASUS
+[2025-09-20 19:02:45.140]:     investigating java home candidate: C:\Program Files\Common Files
+[2025-09-20 19:02:45.147]:     investigating java home candidate: C:\Program Files\dotnet
+[2025-09-20 19:02:45.153]:     investigating java home candidate: C:\Program Files\Internet Explorer
+[2025-09-20 19:02:45.159]:     investigating java home candidate: C:\Program Files\Java
+[2025-09-20 19:02:45.166]:     investigating java home candidate: C:\Program Files\McAfee
+[2025-09-20 19:02:45.173]:     investigating java home candidate: C:\Program Files\Microsoft
+[2025-09-20 19:02:45.180]:     investigating java home candidate: C:\Program Files\Microsoft Office
+[2025-09-20 19:02:45.187]:     investigating java home candidate: C:\Program Files\Microsoft Office 15
+[2025-09-20 19:02:45.193]:     investigating java home candidate: C:\Program Files\Microsoft SQL Server
+[2025-09-20 19:02:45.199]:     investigating java home candidate: C:\Program Files\Microsoft SQL Server Management Studio 21
+[2025-09-20 19:02:45.206]:     investigating java home candidate: C:\Program Files\Microsoft Visual Studio 10.0
+[2025-09-20 19:02:45.213]:     investigating java home candidate: C:\Program Files\Microsoft.NET
+[2025-09-20 19:02:45.219]:     investigating java home candidate: C:\Program Files\ModifiableWindowsApps
+[2025-09-20 19:02:45.225]:     investigating java home candidate: C:\Program Files\NVIDIA Corporation
+[2025-09-20 19:02:45.232]:     investigating java home candidate: C:\Program Files\Riot Vanguard
+[2025-09-20 19:02:45.239]:     investigating java home candidate: C:\Program Files\Uninstall Information
+[2025-09-20 19:02:45.246]:     investigating java home candidate: C:\Program Files\Windows Defender
+[2025-09-20 19:02:45.253]:     investigating java home candidate: C:\Program Files\Windows Mail
+[2025-09-20 19:02:45.259]:     investigating java home candidate: C:\Program Files\Windows Media Player
+[2025-09-20 19:02:45.265]:     investigating java home candidate: C:\Program Files\Windows NT
+[2025-09-20 19:02:45.273]:     investigating java home candidate: C:\Program Files\Windows Photo Viewer
+[2025-09-20 19:02:45.279]:     investigating java home candidate: C:\Program Files\Windows Sidebar
+[2025-09-20 19:02:45.285]:     investigating java home candidate: C:\Program Files\WindowsApps
+[2025-09-20 19:02:45.300]:     investigating java home candidate: C:\Program Files\WindowsPowerShell
+[2025-09-20 19:02:45.307]:     investigating java home candidate: C:\Program Files\WinRAR
+[2025-09-20 19:02:45.314]:     investigating java home candidate: C:\Program Files\Java
+[2025-09-20 19:02:45.320]:     investigating java home candidate: C:\Program Files\Java\jdk-25
+[2025-09-20 19:02:45.320]:     ... parsed java: 3491.0.0.0.0 by Oracle Corporation; final=true
+[2025-09-20 19:02:45.526]: ... end of search for all java locations
+[2025-09-20 19:02:45.526]: exiting -- org.netbeans.installer.wizard.components.actions.netbeans.NbInitializationAction.execute():116
+[2025-09-20 19:02:45.526]: ... bundledProductSkip = null
+[2025-09-20 19:02:45.526]: ... bundledProductToInstall = null
+[2025-09-20 19:02:45.542]: NameResolver - to parse resource:org/netbeans/installer/wizard/components/panels/netbeans/resources/welcome-left-bottom.png
+[2025-09-20 19:02:45.547]: NameResolver - to parse &Help!
+[2025-09-20 19:02:45.548]: NameResolver - to parse < &Back
+[2025-09-20 19:02:45.549]: NameResolver - to parse &Next >
+[2025-09-20 19:02:45.549]: NameResolver - to parse Cancel
+[2025-09-20 19:02:45.549]: NameResolver - to parse <html><h2 style="color: #FF8E00; bold">Welcome to the Apache NetBeans IDE 13 Installer</h2>
+[2025-09-20 19:02:45.550]: NameResolver - to parse </html>
+[2025-09-20 19:02:45.550]: NameResolver - to parse text/html
+[2025-09-20 19:02:45.578]: NameResolver - to parse <html>
+[2025-09-20 19:02:45.578]: NameResolver - to parse The installer will install the NetBeans IDE with the following packs and runtimes.<br>Click Customize to select the packs and runtimes to install.<br><br>
+[2025-09-20 19:02:45.578]: NameResolver - to parse text/html
+[2025-09-20 19:02:45.581]: NameResolver - to parse <html>
+[2025-09-20 19:02:45.581]: NameResolver - to parse {0}<br>
+[2025-09-20 19:02:45.581]: NameResolver - to parse {0}<br>
+[2025-09-20 19:02:45.581]: NameResolver - to parse {0}<br>
+[2025-09-20 19:02:45.581]: NameResolver - to parse {0}<br>
+[2025-09-20 19:02:45.581]: NameResolver - to parse {0}<br>
+[2025-09-20 19:02:45.581]: NameResolver - to parse </html>
+[2025-09-20 19:02:45.581]: NameResolver - to parse text/html
+[2025-09-20 19:02:45.583]: NameResolver - to parse &Customize...
+[2025-09-20 19:02:45.589]: NameResolver - to parse Installation Size: {0}
+[2025-09-20 19:02:45.590]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2025-09-20 19:02:45.591]: NameResolver - to parse $N{install}/NetBeans-13
+[2025-09-20 19:02:45.591]:       --- parsed to C:\Program Files/NetBeans-13
+[2025-09-20 19:02:45.591]: NameResolver - to parse 1.8.0.0.0
+[2025-09-20 19:02:45.591]: NameResolver - to parse 500.0.0
+[2025-09-20 19:02:45.591]: NameResolver - to parse .*
+[2025-09-20 19:02:45.592]: NameResolver - to parse false
+[2025-09-20 19:02:45.592]: NameResolver - to parse false
+[2025-09-20 19:02:45.592]: ... loading registry from resource:data/registry.xml
+[2025-09-20 19:02:45.602]: entering -- org.netbeans.installer.product.Registry.loadProductRegistry():981
+[2025-09-20 19:02:45.602]: validating previous installations
+[2025-09-20 19:02:45.602]: ... validating installations finished
+[2025-09-20 19:02:45.602]: exiting -- org.netbeans.installer.product.Registry.loadProductRegistry():981
+[2025-09-20 19:02:45.602]: ... no Java found
+[2025-09-20 19:02:45.602]: ... loading registry from resource:data/registry.xml
+[2025-09-20 19:02:45.610]: entering -- org.netbeans.installer.product.Registry.loadProductRegistry():981
+[2025-09-20 19:02:45.610]: validating previous installations
+[2025-09-20 19:02:45.610]: ... validating installations finished
+[2025-09-20 19:02:45.610]: exiting -- org.netbeans.installer.product.Registry.loadProductRegistry():981
+[2025-09-20 19:02:45.610]: ... no Java found
+[2025-09-20 19:02:45.610]: NameResolver - to parse false
+[2025-09-20 19:02:45.611]: NameResolver - to parse No compatible JDK was found.
+[2025-09-20 19:02:45.611]: No compatible JDK was found.
+[2025-09-20 19:02:45.612]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2025-09-20 19:02:45.622]: NameResolver - to parse <dummy description>
+[2025-09-20 19:02:47.613]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2025-09-20 19:02:48.426]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2025-09-20 19:02:48.435]: NameResolver - to parse &Help!
+[2025-09-20 19:02:48.437]: NameResolver - to parse < &Back
+[2025-09-20 19:02:48.437]: NameResolver - to parse &Next >
+[2025-09-20 19:02:48.437]: NameResolver - to parse Cancel
+[2025-09-20 19:02:48.437]: NameResolver - to parse I &accept the terms in the license agreement
+[2025-09-20 19:02:48.437]: NameResolver - to parse org/netbeans/installer/product/components/netbeans-license.txt
+[2025-09-20 19:02:48.438]: NameResolver - to parse $R{org/netbeans/installer/product/components/netbeans-license.txt;UTF-8}
+[2025-09-20 19:02:48.441]: NameResolver - to parse {0}
+[2025-09-20 19:02:48.466]: NameResolver - to parse License Agreement
+[2025-09-20 19:02:48.466]: NameResolver - to parse License Agreement
+[2025-09-20 19:02:48.467]: NameResolver - to parse License Agreement
+[2025-09-20 19:02:48.467]: NameResolver - to parse License Agreement
+[2025-09-20 19:02:48.467]: NameResolver - to parse Please read the following license agreement carefully.
+[2025-09-20 19:02:48.497]: NameResolver - to parse License Agreement
+[2025-09-20 19:02:48.497]: NameResolver - to parse Please read the following license agreement carefully.
+[2025-09-20 19:02:51.537]: NameResolver - to parse C:\Program Files\NetBeans-13
+[2025-09-20 19:02:51.538]: NameResolver - to parse 1.8.0.0.0
+[2025-09-20 19:02:51.538]: NameResolver - to parse 500.0.0
+[2025-09-20 19:02:51.538]: NameResolver - to parse .*
+[2025-09-20 19:02:51.539]: NameResolver - to parse false
+[2025-09-20 19:02:51.539]: NameResolver - to parse false
+[2025-09-20 19:02:51.539]: ... loading registry from resource:data/registry.xml
+[2025-09-20 19:02:51.553]: entering -- org.netbeans.installer.product.Registry.loadProductRegistry():981
+[2025-09-20 19:02:51.553]: validating previous installations
+[2025-09-20 19:02:51.553]: ... validating installations finished
+[2025-09-20 19:02:51.553]: exiting -- org.netbeans.installer.product.Registry.loadProductRegistry():981
+[2025-09-20 19:02:51.553]: ... no Java found
+[2025-09-20 19:02:51.701]: NameResolver - to parse &Help!
+[2025-09-20 19:02:51.701]: NameResolver - to parse < &Back
+[2025-09-20 19:02:51.701]: NameResolver - to parse &Next >
+[2025-09-20 19:02:51.701]: NameResolver - to parse Cancel
+[2025-09-20 19:02:51.701]: NameResolver - to parse &JDK™ for the Apache NetBeans IDE:
+[2025-09-20 19:02:51.703]: NameResolver - to parse 1.8.0.0.0
+[2025-09-20 19:02:51.703]: NameResolver - to parse 500.0.0
+[2025-09-20 19:02:51.704]: NameResolver - to parse <html>The installer could not find a compatible JDK installation, specify it manually.<br>The minimum required version is {0}. To download JDK, visit <a href="{2}">{2}</a>
+[2025-09-20 19:02:51.704]: NameResolver - to parse http://www.oracle.com/technetwork/java/javase/downloads/
+[2025-09-20 19:02:51.705]: Checking if java.awt.Desktop.getDesktop().browse() functionality is supported
+[2025-09-20 19:02:51.712]: ... loading registry from resource:data/registry.xml
+[2025-09-20 19:02:51.719]: entering -- org.netbeans.installer.product.Registry.loadProductRegistry():981
+[2025-09-20 19:02:51.719]: validating previous installations
+[2025-09-20 19:02:51.719]: ... validating installations finished
+[2025-09-20 19:02:51.719]: exiting -- org.netbeans.installer.product.Registry.loadProductRegistry():981
+[2025-09-20 19:02:51.719]: ... no Java found
+[2025-09-20 19:02:51.719]: NameResolver - to parse Br&owse...
+[2025-09-20 19:02:51.719]: NameResolver - to parse &Install the Apache NetBeans IDE to:
+[2025-09-20 19:02:51.719]: NameResolver - to parse B&rowse...
+[2025-09-20 19:02:51.721]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:02:51.723]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:02:51.723]: NameResolver - to parse Apache NetBeans IDE 13 Installation
+[2025-09-20 19:02:51.723]: NameResolver - to parse Apache NetBeans IDE 13 Installation
+[2025-09-20 19:02:51.724]: NameResolver - to parse Apache NetBeans IDE 13 Installation
+[2025-09-20 19:02:51.724]: NameResolver - to parse Apache NetBeans IDE 13 Installation
+[2025-09-20 19:02:51.724]: NameResolver - to parse Choose the installation folder and JDK™.
+[2025-09-20 19:02:51.724]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:02:51.735]: NameResolver - to parse Apache NetBeans IDE 13 Installation
+[2025-09-20 19:02:51.735]: NameResolver - to parse Choose the installation folder and JDK™.
+[2025-09-20 19:02:53.726]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:02:55.729]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:02:57.732]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:02:59.736]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:01.738]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:03.740]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:05.743]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:07.746]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:09.748]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:11.749]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:13.752]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:15.756]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:17.762]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:19.767]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:21.769]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:23.773]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:25.777]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:27.781]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:29.785]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:31.787]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:33.791]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:35.793]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:36.257]: ... opening in the browser: http://www.oracle.com/technetwork/java/javase/downloads/
+[2025-09-20 19:03:36.258]: ... browse (bs): http://www.oracle.com/technetwork/java/javase/downloads/
+[2025-09-20 19:03:37.796]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:39.801]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:41.804]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:43.806]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:45.808]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:47.811]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:49.816]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:51.819]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:53.822]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:55.828]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:57.833]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:03:59.838]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:01.841]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:03.843]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:05.845]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:07.850]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:09.855]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:11.860]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:13.864]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:15.871]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:17.874]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:19.878]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:21.883]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:23.887]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:25.893]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:27.896]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:29.899]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:31.902]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:33.906]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:35.907]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:37.909]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:39.913]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:41.914]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:43.915]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:45.919]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:47.922]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:49.926]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:51.928]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:53.933]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:55.935]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:57.939]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:04:59.943]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:01.947]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:03.949]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:05.951]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:07.954]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:09.969]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:11.973]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:13.974]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:15.979]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:17.983]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:19.988]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:21.992]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:23.995]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:25.999]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:28.004]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:30.007]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:32.009]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:34.014]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:36.018]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:38.021]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:40.029]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:42.048]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:44.055]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:46.064]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:48.069]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:50.097]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:52.106]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:54.124]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:56.136]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:05:58.154]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:00.156]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:02.176]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:04.179]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:06.190]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:08.200]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:10.206]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:12.215]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:14.220]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:16.233]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:18.241]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:20.262]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:22.270]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:24.275]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:26.280]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:28.289]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:30.304]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:32.312]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:34.322]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:36.330]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:38.350]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:40.363]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:42.370]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:44.378]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:46.387]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:48.412]: NameResolver - to parse The path to the JDK cannot be empty.
+[2025-09-20 19:06:50.420]: NameResolver - to parse The path to the JDK cannot be empty.

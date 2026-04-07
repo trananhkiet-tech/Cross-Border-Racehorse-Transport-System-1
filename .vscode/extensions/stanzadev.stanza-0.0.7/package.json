@@ -1,0 +1,153 @@
+{
+	"name": "stanza",
+	"displayName": "👨‍💻 Stanza",
+	"description": "Master React in 15 min/day. Bite-sized lessons on React, Next.js & TypeScript in your editor.",
+	"version": "0.0.7",
+	"publisher": "stanzadev",
+	"license": "SEE LICENSE IN LICENSE",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/stanza-dev/stanza.git"
+	},
+	"icon": "images/icon.png",
+	"engines": {
+		"vscode": "^1.80.0"
+	},
+	"categories": [
+		"Education",
+		"Other"
+	],
+	"keywords": [
+		"react",
+		"react19",
+		"nextjs",
+		"next.js",
+		"typescript",
+		"javascript",
+		"hooks",
+		"server-components",
+		"learning",
+		"micro-learning",
+		"challenges",
+		"frontend"
+	],
+	"activationEvents": [
+		"onStartupFinished",
+		"onUri"
+	],
+	"main": "./dist/extension.js",
+	"contributes": {
+		"commands": [
+			{
+				"command": "stanza.login",
+				"title": "Stanza: Login"
+			},
+			{
+				"command": "stanza.logout",
+				"title": "Stanza: Logout"
+			},
+			{
+				"command": "stanza.showPanel",
+				"title": "Stanza: Show Learning Panel"
+			},
+			{
+				"command": "stanza.refreshContent",
+				"title": "Stanza: Refresh Content"
+			}
+		],
+		"viewsContainers": {
+			"panel": [
+				{
+					"id": "stanzaPanel",
+					"title": "👨‍💻 Stanza",
+					"icon": "$(book)"
+				}
+			]
+		},
+		"views": {
+			"stanzaPanel": [
+				{
+					"id": "stanzaLearning",
+					"name": "Learning",
+					"type": "webview"
+				}
+			]
+		},
+		"configuration": {
+			"title": "Stanza",
+			"properties": {
+				"stanza.apiBaseUrl": {
+					"type": "string",
+					"default": "https://api.stanza.dev/v1",
+					"markdownDescription": "Base URL for the Stanza API"
+				},
+				"stanza.webAppUrl": {
+					"type": "string",
+					"default": "https://stanza.dev",
+					"markdownDescription": "URL of the web app for authentication"
+				},
+				"stanza.autoRefreshInterval": {
+					"type": "number",
+					"default": 300,
+					"minimum": 60,
+					"markdownDescription": "Interval in seconds to auto-refresh learning content"
+				},
+				"stanza.useMockData": {
+					"type": "boolean",
+					"default": false,
+					"markdownDescription": "Use mock data instead of real API (for testing without a backend)"
+				}
+			}
+		}
+	},
+	"scripts": {
+		"vscode:prepublish": "pnpm run package",
+		"compile": "webpack",
+		"watch": "webpack --watch",
+		"package": "webpack --mode production --devtool hidden-source-map",
+		"compile-tests": "tsc -p . --outDir out",
+		"watch-tests": "tsc -p . -w --outDir out",
+		"pretest": "pnpm run compile-tests && pnpm run compile && pnpm run lint",
+		"lint": "eslint src",
+		"test": "vscode-test"
+	},
+	"dependencies": {
+		"class-variance-authority": "^0.7.1",
+		"clsx": "^2.1.1",
+		"react": "^19.0.0",
+		"react-dom": "^19.0.0",
+		"tailwind-merge": "^2.6.0",
+		"zod": "^3.24.0",
+		"zustand": "^5.0.2"
+	},
+	"devDependencies": {
+		"@tailwindcss/postcss": "^4.1.18",
+		"@types/mocha": "^10.0.10",
+		"@types/node": "22.x",
+		"@types/react": "^19.0.0",
+		"@types/react-dom": "^19.0.0",
+		"@types/vscode": "^1.80.0",
+		"@typescript-eslint/eslint-plugin": "^8.45.0",
+		"@typescript-eslint/parser": "^8.45.0",
+		"@vscode/test-cli": "^0.0.11",
+		"@vscode/test-electron": "^2.5.2",
+		"copy-webpack-plugin": "^12.0.2",
+		"css-loader": "^7.1.2",
+		"eslint": "^9.36.0",
+		"ovsx": "^0.10.8",
+		"postcss": "^8.4.49",
+		"postcss-import": "^16.1.0",
+		"postcss-loader": "^8.1.1",
+		"style-loader": "^4.0.0",
+		"tailwindcss": "^4.1.18",
+		"ts-loader": "^9.5.4",
+		"typescript": "^5.9.3",
+		"webpack": "^5.102.0",
+		"webpack-cli": "^6.0.1"
+	},
+	"__metadata": {
+		"installedTimestamp": 1775313857176,
+		"targetPlatform": "undefined",
+		"size": 13889618
+	}
+}

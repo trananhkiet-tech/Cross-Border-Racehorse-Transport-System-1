@@ -1,0 +1,48 @@
+.container {
+  padding: 20px;
+}
+
+.title {
+  text-align: center;
+}
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  width: 250px;
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 10px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: gray;
+  
+}
+
+.current-price {
+  color: red; 
+  font-weight: bold;
+}
+
+.btn {
+  background-color: red;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: auto;
+}
